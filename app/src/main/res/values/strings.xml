@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">44Days</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_formulas">Formulas</string>
+    <string name="nav_forecast">Forecast</string>
+    <string name="nav_exams">Exams</string>
+    <string name="nav_profile">Profile</string>
+    <string name="cd_app_logo">44Days App Logo</string>
+    <string name="cd_toggle_theme">Toggle dark and light theme</string>
+    <string name="cd_open_timer">Open focus timer</string>
+    <string name="cd_add_task">Add study task</string>
+    <string name="cd_edit_task">Edit task</string>
+    <string name="cd_delete_task">Delete task</string>
+    <string name="cd_close_dialog">Close dialog</string>
+    <string name="notification_channel_name">Study Reminders</string>
+    <string name="notification_channel_desc">Evening alerts for unfinished daily study tasks</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "44Days",
+  "description": "44-day study planner, syllabus tracker, XP rewards, and AI timetable importer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "433484696703",
+    "project_id": "gen-lang-client-0464746254",
+    "storage_bucket": "gen-lang-client-0464746254.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433484696703:android:e5d4649bb4c9b2235e034a",
+        "android_client_info": {
+          "package_name": "com.aistudio.fortyfourdays.kqrxmz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "[REDACTED-SECRET]"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
